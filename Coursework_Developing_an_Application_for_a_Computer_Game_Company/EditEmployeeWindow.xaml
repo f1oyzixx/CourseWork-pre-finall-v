@@ -1,0 +1,48 @@
+﻿<Window x:Class="Coursework_Developing_an_Application_for_a_Computer_Game_Company.EditEmployeeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Coursework_Developing_an_Application_for_a_Computer_Game_Company"
+        mc:Ignorable="d"
+        Icon="/channels4_profile.jpg"
+        Title="Редактирование сотрудника" Height="530" Width="400"
+        WindowStartupLocation="CenterScreen" Background="#F5F6FA">
+    <Grid>
+        <Grid Margin="20">
+            <StackPanel>
+                <TextBlock Text="Изменить сотрудника" FontSize="24" FontWeight="Bold" Margin="0,0,0,20" HorizontalAlignment="Center" Foreground="#2D3436"/>
+
+                <TextBlock Text="ФИО сотрудника:" Margin="0,10,0,5" Foreground="#2D3436"/>
+                <TextBox x:Name="txtFullName" Padding="8" Margin="0,0,0,10"
+                    Style="{StaticResource ModernFieldStyle}" BorderThickness="1"/>
+                
+                <TextBlock Text="Логин:" Margin="0,10,0,5" Foreground="#2D3436"/>
+                <TextBox x:Name="txtLogin" Padding="8" Margin="0,0,0,10"
+                     Style="{StaticResource ModernFieldStyle}" BorderThickness="1"/>
+
+                <TextBlock Text="Пароль:" Margin="0,10,0,5" Foreground="#2D3436"/>
+                <PasswordBox x:Name="txtPassword" Padding="8" Margin="0,0,0,10"
+                     Style="{StaticResource ModernFieldStyle}" BorderThickness="1"/>
+
+                <TextBlock Text="Роль в компании" Margin="0,10,0,5" Foreground="#2D3436"/>
+                <ComboBox x:Name="cmbRole" Padding="8" Margin="0,0,0,20"
+                      DisplayMemberPath="RoleName" SelectedValuePath="RoleID" Height="40"/>
+
+                <UniformGrid Columns="2">
+                    <Button x:Name="btnSave" Content="Сохранить" Click="btnSave_Click"
+                        Style="{StaticResource PurpleButtonStyle}" Foreground="White" Padding="15,10" Margin="5"/>
+
+                    <Button x:Name="btnCancel" Content="Отмена" Click="btnCancel_Click"
+                        Background="#FF7675" Foreground="White" Padding="15,10" Margin="5">
+                        <Button.Resources>
+                            <Style TargetType="Border">
+                                <Setter Property="CornerRadius" Value="10"/>
+                            </Style>
+                        </Button.Resources>
+                    </Button>
+                </UniformGrid>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="939310b3e6d140a08b09ee8e1ff11df6" Name="Diagram1">
+        <EntityTypeShape EntityType="GameDevManagemetSystemDBModel.Assets" Width="1.5" PointX="5.25" PointY="4.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="GameDevManagemetSystemDBModel.Clients" Width="1.5" PointX="0.75" PointY="6.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="GameDevManagemetSystemDBModel.Employees" Width="1.5" PointX="6" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="GameDevManagemetSystemDBModel.Feedback" Width="1.5" PointX="5.25" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="GameDevManagemetSystemDBModel.Genres" Width="1.5" PointX="0.75" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="GameDevManagemetSystemDBModel.Platforms" Width="1.5" PointX="8.75" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="GameDevManagemetSystemDBModel.Projects" Width="1.5" PointX="3" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="GameDevManagemetSystemDBModel.Roles" Width="1.5" PointX="3.75" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="GameDevManagemetSystemDBModel.Tasks" Width="1.5" PointX="8.25" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="GameDevManagemetSystemDBModel.TaskStatuses" Width="1.5" PointX="6" PointY="10.875" IsExpanded="true" />
+        <AssociationConnector Association="GameDevManagemetSystemDBModel.FK__Assets__ProjectI__4CA06362" ManuallyRouted="false" />
+        <AssociationConnector Association="GameDevManagemetSystemDBModel.FK__Projects__Client__44FF419A" ManuallyRouted="false" />
+        <AssociationConnector Association="GameDevManagemetSystemDBModel.FK__Employees__RoleI__412EB0B6" ManuallyRouted="false" />
+        <AssociationConnector Association="GameDevManagemetSystemDBModel.FK__Tasks__EmployeeI__48CFD27E" ManuallyRouted="false" />
+        <AssociationConnector Association="GameDevManagemetSystemDBModel.FK__Feedback__Projec__4F7CD00D" ManuallyRouted="false" />
+        <AssociationConnector Association="GameDevManagemetSystemDBModel.FK__Projects__GenreI__440B1D61" ManuallyRouted="false" />
+        <AssociationConnector Association="GameDevManagemetSystemDBModel.FK__Tasks__ProjectID__47DBAE45" ManuallyRouted="false" />
+        <AssociationConnector Association="GameDevManagemetSystemDBModel.FK__Tasks__StatusID__49C3F6B7" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="GameDevManagemetSystemDBModel.sysdiagrams" Width="1.5" PointX="0.75" PointY="9.75" />
+        <AssociationConnector Association="GameDevManagemetSystemDBModel.FK_Projects_Platforms" />
+        <AssociationConnector Association="GameDevManagemetSystemDBModel.FK_Feedback_Clients" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
